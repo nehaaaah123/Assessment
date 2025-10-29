@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  background: #f7fafc;
+  color: #111;
+  padding: 20px;
+}
+
+.app {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+
+.app-header { 
+  text-align: center;
+   margin-bottom: 12px; 
+}
+.btn{
+  background:white;
+  border:solid black 2px;
+  padding:10px;
+  border-radius:20px;
+  font-weight: bold;
+  color: sienna;
+  width: 100px;
+}
+
+.item-form{
+  display:flex;
+  flex-direction: column;
+  gap:10px;
+  margin-bottom: 20px;
+  width:100%;
+}
+
+h1{
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: sienna;
+}
+
+.empty p{
+  font-size:1rem;
+  color:black;
+  text-align: left;
+  margin: 5px 0;
+  line-height:1rem;
+  font-weight: normal;
+}
